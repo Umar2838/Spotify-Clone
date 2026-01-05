@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone - Perfect Responsive</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="navbar">
+            <div class="nav-left">
+                <div class="logo-circle">
+                    <i class="fa-brands fa-spotify"></i>
+                </div>
+                <button class="nav-btn-home"><i class="fa-solid fa-house"></i></button>
+            </div>
+
+            <div class="nav-center">
+                <div class="search-input-wrapper">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" placeholder="What do you want to play?">
+                    <div class="search-sep"></div>
+                    <i class="fa-solid fa-box-archive browse-icon"></i>
+                </div>
+            </div>
+
+            <div class="nav-right">
+                <div class="extra-links">
+                    <span>Premium</span>
+                    <span>Support</span>
+                    <span>Download</span>
+                </div>
+                <div class="v-divider"></div>
+                <span class="signup-link">Sign up</span>
+                <button class="btn-white-pill">Log in</button>
+            </div>
+        </header>
+
+        <div class="main-body">
+            <aside class="sidebar">
+                <div class="sidebar-inner">
+                    <div class="library-top">
+                        <div class="lib-label">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#b3b3b3"><path d="M3 22a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1zM15.5 2.11L14 2.11a1 1 0 0 0-1 1v17.78a1 1 0 0 0 1 1h1.5a1 1 0 0 0 1-1V3.11a1 1 0 0 0-1-1zM21 2.11l-1.5 0a1 1 0 0 0-1 1v17.78a1 1 0 0 0 1 1H21a1 1 0 0 0 1-1V3.11a1 1 0 0 0-1-1z"></path></svg>
+                            <span>Your Library</span>
+                        </div>
+                        <i class="fa-solid fa-plus plus-icon"></i>
+                    </div>
+
+                    <div class="sidebar-scroll-area">
+                        <div class="promo-box">
+                            <p class="p-bold">Create your first playlist</p>
+                            <p class="p-small">It's easy, we'll help you</p>
+                            <button class="btn-white-small">Create playlist</button>
+                        </div>
+                        <div class="promo-box">
+                            <p class="p-bold">Let's find some podcasts to follow</p>
+                            <p class="p-small">We'll keep you updated on new episodes</p>
+                            <button class="btn-white-small">Browse podcasts</button>
+                        </div>
+                        <div class="promo-box">
+                            <p class="p-bold">Save your favorite songs</p>
+                            <p class="p-small">Click the heart to save</p>
+                            <button class="btn-white-small">See saved</button>
+                        </div>
+
+                        <div class="legal-links">
+                            <span>Legal</span> <span>Safety & Privacy</span> <span>Cookies</span> <span>About Ads</span> <span>Accessibility</span>
+                            <button class="lang-selector"><i class="fa-solid fa-globe"></i> English</button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <section class="shelf">
+                    <div class="shelf-head"><h2>Popular artists</h2> <a href="#">Show all</a></div>
+                    <div class="card-grid">
+                        <div class="card" data-artist="pritam" ><img src="https://i.scdn.co/image/ab67616100005174cb6926f44f620555ba444fca" class="circle-img"><strong>Pritam</strong><p>Artist</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-artist="afusic" ><img src="https://i.scdn.co/image/ab676161000051743074cd7d10bc635009ab64cc" class="circle-img"><strong>Afusic</strong><p>Artist</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-artist="atif" ><img src="https://i.scdn.co/image/ab67616100005174c40600e02356cc86f0debe84" class="circle-img"><strong>Atif Aslam</strong><p>Artist</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-artist="shubh" ><img src="https://i.scdn.co/image/ab676161000051744490e20daec093c04ede38c6" class="circle-img"><strong>Shubh</strong><p>Artist</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-artist="anuv" ><img src="https://i.scdn.co/image/ab67616100005174a837a6cb82dd949d5e1f9b53" class="circle-img"><strong>Anuv Jain</strong><p>Artist</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                    </div>
+                </section>
+                <section class="shelf">
+                    <div class="shelf-head"><h2>Popular albums</h2> <a href="#">Show all</a></div>
+                    <div class="card-grid">
+                        <div class="card" data-audio="audio/Pal Pal(KoshalWorld.Com).mp3" ><img src="https://i.scdn.co/image/ab67616d00001e0285c5968be0d0d9c545241124" class="square-img"><strong>Pal Pal</strong><p>Afusic</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-audio="audio/Pal Pal(KoshalWorld.Com).mp3" ><img src="https://i.scdn.co/image/ab67616d00001e028e1bd9f2ca754ace0396d72f" class="square-img"><strong>Secario</strong><p>Shubh</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-audio="audio/Jhol(KoshalWorld.Com).mp3" ><img src="https://i.scdn.co/image/ab67616d00001e021344800458a38197bfc721f3" class="square-img"><strong>Jhol</strong><p>Maanu</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-audio="audio/Safar - Juss (Mr-Punjab.Com).mp3" ><img src="https://i.scdn.co/image/ab67616d00001e02dace28f8bd8585a21fc58088" class="square-img"><strong>Safar</strong><p>Bayaan</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                        <div class="card" data-audio="audio/AFSOS ft. AP Dhillon(KoshalWorld.Com).mp3" ><img src="https://i.scdn.co/image/ab67616d00001e028537cf974af2c408bdd8e1a6" class="square-img"><strong>Afsos</strong><p>Anuv Jain</p><div class="play-circle"><i class="fa-solid fa-play"></i></div></div>
+                    </div>
+                </section>
+                <footer class="site-footer">
+                    <div class="footer-grid">
+                        <div class="f-col"><h4>Company</h4><p>About</p><p>Jobs</p><p>For the Record</p></div>
+                        <div class="f-col"><h4>Communities</h4><p>For Artists</p><p>Developers</p><p>Advertising</p><p>Investors</p></div>
+                        <div class="f-col"><h4>Useful links</h4><p>Support</p><p>Free Mobile App</p></div>
+                        <div class="f-socials">
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-facebook"></i>
+                        </div>
+                    </div>
+                    <hr class="f-hr">
+                    <p class="f-copy">© 2026 Spotify AB</p>
+                </footer>
+                </main>
+        </div>
+    </div>
+
+    <audio id="globalPlayer"></audio>
+
+ <div id="artistModal" class="artist-modal hidden">
+  <div class="artist-modal-content">
+
+    <div class="artist-header">
+      <img id="artistCover" src="" alt="artist">
+      <div class="artist-info">
+        <span class="artist-type">Artist</span>
+        <h2 id="artistName"></h2>
+        <button class="artist-play-btn">
+          <i class="fa-solid fa-play"></i>
+        </button>
+      </div>
+      <span class="artist-close">&times;</span>
+    </div>
+
+    <div class="artist-songs">
+      <h3>Popular</h3>
+      <ul id="artistSongs"></ul>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+    <script src="./app.js" ></script>
+
+</body>
+</html>
